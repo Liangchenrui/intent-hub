@@ -13,7 +13,7 @@ from pathlib import Path
 
 # DeepSeek 配置
 DEEPSEEK_CONFIG = {
-    "api_key": "***REMOVED***",
+    "api_key": os.getenv("DEEPSEEK_API_KEY", ""),
     "base_url": "https://api.deepseek.com",
     "model": "deepseek-chat"
 }
